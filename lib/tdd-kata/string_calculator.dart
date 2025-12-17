@@ -1,3 +1,5 @@
 class StringCalculator {
-  static add(String input) {}
+  static int add(String input) {
+    return 0;
+  }
 }
