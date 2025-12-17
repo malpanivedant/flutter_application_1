@@ -13,4 +13,8 @@ void main() {
   test("Test 3: sum for comma separated numbers", () {
     expect(StringCalculator.add("1,5"), 6);
   });
+
+  test("Test 4: sum for any amount of numbers", () {
+    expect(StringCalculator.add("1,5,8"), 14);
+  });
 }
