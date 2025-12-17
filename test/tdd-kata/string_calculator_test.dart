@@ -5,4 +5,8 @@ void main() {
   test("Test 1: returns 0 for empty string", () {
     expect(StringCalculator.add(""), 0);
   });
+
+  test("Test 2: handle number as string", () {
+    expect(StringCalculator.add("1"), 1);
+  });
 }
