@@ -21,4 +21,8 @@ void main() {
   test("Test 5: handle newlines between numbers", () {
     expect(StringCalculator.add("1\n2,3"), 6);
   });
+
+  test("Test 6: support custom delimiter", () {
+    expect(StringCalculator.add("//;\n1;2"), 3);
+  });
 }
