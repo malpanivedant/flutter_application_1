@@ -25,4 +25,12 @@ void main() {
   test("Test 6: support custom delimiter", () {
     expect(StringCalculator.add("//;\n1;2"), 3);
   });
+
+  test("Test 7: throw exception on a negative number", () {
+    expect(
+      () => StringCalculator.add("1,-2,3"),
+      throwsA(predicate(
+          (e) => e.toString() == "Exception: negatives not allowed: -2")),
+    );
+  });
 }
