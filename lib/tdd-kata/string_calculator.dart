@@ -2,8 +2,18 @@ class StringCalculator {
   static int add(String input) {
     if (input.isEmpty) return 0;
 
-    input = input.replaceAll("\n", ",");
-    final parts = input.split(",");
+    String numbers = input;
+    String delimiter = ",";
+
+    if (input.startsWith("//")) {
+      final split = input.split("\n");
+      delimiter = split[0].substring(2);
+      numbers = split[1];
+    }
+
+    numbers = numbers.replaceAll("\n", delimiter);
+    final parts = numbers.split(delimiter);
+
     return parts.fold(0, (sum, number) => sum + int.parse(number));
   }
 }
