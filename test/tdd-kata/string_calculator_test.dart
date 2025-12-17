@@ -33,4 +33,12 @@ void main() {
           (e) => e.toString() == "Exception: negatives not allowed: -2")),
     );
   });
+
+  test("Test 8: throw exception on multiple negative numbers", () {
+    expect(
+      () => StringCalculator.add("1,-2,3,-4"),
+      throwsA(predicate(
+          (e) => e.toString() == "Exception: negatives not allowed: -2 -4")),
+    );
+  });
 }
