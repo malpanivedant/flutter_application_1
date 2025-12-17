@@ -9,4 +9,8 @@ void main() {
   test("Test 2: handle number as string", () {
     expect(StringCalculator.add("1"), 1);
   });
+
+  test("Test 3: sum for comma separated numbers", () {
+    expect(StringCalculator.add("1,5"), 6);
+  });
 }
