@@ -17,4 +17,8 @@ void main() {
   test("Test 4: sum for any amount of numbers", () {
     expect(StringCalculator.add("1,5,8"), 14);
   });
+
+  test("Test 5: handle newlines between numbers", () {
+    expect(StringCalculator.add("1\n2,3"), 6);
+  });
 }
