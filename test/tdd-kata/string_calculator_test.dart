@@ -41,4 +41,8 @@ void main() {
           (e) => e.toString() == "Exception: negatives not allowed: -2 -4")),
     );
   });
+
+  test('Test 9:  multiplying number if * is delimiter', () {
+    expect(StringCalculator.add("//*\n2*3"), 6);
+  });
 }

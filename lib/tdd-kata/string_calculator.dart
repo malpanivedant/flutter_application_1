@@ -20,6 +20,8 @@ class StringCalculator {
       throw Exception("negatives not allowed: ${negatives.join(" ")}");
     }
 
-    return parts.fold(0, (sum, n) => sum + n);
+    return (delimiter == '*')
+        ? parts.fold(1, (sum, n) => sum * n)
+        : parts.fold(0, (sum, n) => sum + n);
   }
 }
